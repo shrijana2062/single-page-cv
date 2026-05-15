@@ -1,0 +1,93 @@
+/* style.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.CV {
+  max-width: 80px;
+  margin: 40px auto;
+  padding: 40px;
+  background-color: #ffffff;
+
+  border: 4px double #333;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  background-color: #f2f2f2;
+  font-family: Arial, sans-serif;
+  color: #333;
+  padding: 20px;
+}
+
+.CV {
+  max-width: 800px;
+  margin: auto;
+}
+
+
+h1 {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #4CAF50;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.contact p {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+
+
+section {
+  margin-top: 45px;
+}
+
+h3 {
+  color: #4CAF50;
+  font-size: 28px;
+  margin-bottom: 18px;
+}
+
+.item {
+  margin-bottom: 40px;
+}
+
+h4 {
+  color: #3b73d1;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.date {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+
+
+ul {
+  margin-left: 25px;
+  margin-bottom: 15px;
+}
+
+ul li {
+  font-size: 18px;
+  line-height: 1.8;
+}
